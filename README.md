@@ -30,7 +30,7 @@ To build and run this project, you will need:
 * A **C++ Compiler** supporting C++17 or newer.
 * **SFML Library** (Simple and Fast Multimedia Library) installed and linked to your project.
 **Important:** Ensure that the `GrafStandartVer.txt` file is located in the root working directory when running the executable, otherwise, the graph map will not load.
-## 📁 Project File Structure
+##  Project File Structure
 * `main.cpp` - The main application loop, SFML window initialization, pairing logic, and event handling.
 * `Agent.h` / `funckje_agent.cpp` - Definitions for the base `Agent` class and its derived classes (`Agent_dfs`, `Agent_random`), including their specific movement algorithms.
 * `Wierzcholek.h` / `funckje.cpp` - Contains the `Vertex_` class and the logic for generating the map and loading data from the text file.
